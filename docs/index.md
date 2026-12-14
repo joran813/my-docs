@@ -14,3 +14,7 @@
 - [关于本项目](about.md)
 - [使用指南](guide.md)
 - [API参考](api.md)
+
+## 部署验证
+
+本页面由 GitHub Actions 自动构建并部署到 GitHub Pages，提交时间 2026-12-14。
